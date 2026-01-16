@@ -1,0 +1,21 @@
+import { ActionSheet, Rate, Icon, Search, Swipe, SwipeItem, Grid, GridItem, Button, Tabbar, TabbarItem, NavBar, Toast, Stepper, Dialog, Checkbox, Tab, Tabs } from 'vant'
+import Vue from 'vue'
+
+Vue.use(Tab)
+Vue.use(Tabs)
+Vue.use(Stepper)
+Vue.use(ActionSheet)
+Vue.use(Rate)
+Vue.use(Icon)
+Vue.use(Search)
+Vue.use(Swipe)
+Vue.use(SwipeItem)
+Vue.use(GridItem)
+Vue.use(Grid)
+Vue.use(NavBar)
+Vue.use(Tabbar)
+Vue.use(TabbarItem)
+Vue.use(Button)
+Vue.use(Toast)
+Vue.use(Dialog)
+Vue.use(Checkbox)
